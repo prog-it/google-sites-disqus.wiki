@@ -11,7 +11,7 @@ Here is the simple solution.
 1. Register your site at Disqus to get a short name: https://disqus.com/admin/signup (learn [here](https://help.disqus.com/customer/portal/articles/466208-what-s-a-shortname-) what is it).
 2. Open for editing your Google Sites page, that you want to add Disqus comments to, and place cursor where you want to see comments.
 3. In the upper-left coner choose menu *Insert -> More gadgets...*.
-4. In the shown dialog choose *Add gadget by URL* and paste this URL: https://rawgit.com/prog-it/google-sites-disqus/master/disqus-gadget.xml (or download this file and host it somewhere by yourself).
+4. In the shown dialog choose *Add gadget by URL* and paste this URL: https://cdn.rawgit.com/prog-it/google-sites-disqus/d5a10aeb/disqus-gadget.xml (or download this file and host it somewhere by yourself).
 5. A dialog with gadget parameters will open. Fill in: [Disqus shortname](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#shortname) (required), [Discus URL](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#thispageurl) (strongly recommended), [Discus identifier](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#thispageidentifier) (strongly recommended), [Disqus title](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#thispageidentifier) (optional).
 6. Now you can preview or finish inserting gadget.
 
