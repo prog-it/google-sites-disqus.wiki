@@ -12,7 +12,7 @@
 1. Зарегистрируйте свой сайт на Disqus, чтобы получить "короткое имя" (shortname): https://disqus.com/admin/signup (можете прочитать  [здесь](https://help.disqus.com/customer/portal/articles/466208-what-s-a-shortname-) что это такое).
 1. Откройте страницу вашего сайта в Google Sites, на которую вы хотите добавить комментарии Disqus, в режиме редактирования и поместите курсор туда, где должны быть комментарии.
 1. В левом верхнем углу выберите пункт меню *Вставка -> Дополнительные гаджеты...*.
-1. В открывшемся диалоге выберите *Добавить гаджет по URL* и вставьте этот URL: https://rawgit.com/prog-it/google-sites-disqus/master/disqus-gadget.xml (или скачайте этот файл и захостите его где-нибудь у себя).
+1. В открывшемся диалоге выберите *Добавить гаджет по URL* и вставьте этот URL: https://cdn.rawgit.com/prog-it/google-sites-disqus/d5a10aeb/disqus-gadget.xml (или скачайте этот файл и захостите его где-нибудь у себя).
 1. Откроется диалог с параметрами гаджета. Заполните: [Disqus shortname](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#shortname) (обязательно), [Discus URL](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#thispageurl) (настоятельно рекомендуется), [Discus identifier](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#thispageidentifier) (настоятельно рекомендуется), [Disqus title](https://help.disqus.com/customer/portal/articles/472098-javascript-configuration-variables#thispageidentifier) (рекомендуется).
 1. Можете нажать предпросмотр или завершить вставку гаджета.
 
